@@ -36,7 +36,6 @@ export default function SignUpScreen() {
     setLoading(true);
 
     try {
-      // 1️⃣ Send OTP for the email
       const otpResponse = await fetch(`${BACKEND_URL}/api/otp/send`, {
         method: "POST",
         headers: { "Content-Type": "application/json" },

@@ -1,5 +1,5 @@
 import React, { useState } from "react";
-import { View, Text, TextInput, TouchableOpacity, ActivityIndicator, StyleSheet, ScrollView, Alert, Platform } from "react-native";
+import { View, Text, TextInput, TouchableOpacity, ActivityIndicator, StyleSheet, ScrollView, Alert, Platform,Image } from "react-native";
 import { useNavigation, useRoute, RouteProp } from "@react-navigation/native";
 import { NativeStackNavigationProp } from "@react-navigation/native-stack";
 import { RootStackParamList } from '../../../App';
@@ -67,6 +67,8 @@ export default function VerifyEmailScreen() {
 
   return (
     <ScrollView contentContainerStyle={styles.container}>
+
+             <Image source={require('../../assets/image.png')} style={{ width: 90, height: 90, borderRadius: 64}} />
       <Text style={styles.title}>Verify Your Email</Text>
       <Text style={styles.subtitle}>Enter the OTP sent to {email}</Text>
 
